@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2108891195309170983",
+    "created_at": "2026-10-10T12:03:36.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T13:03:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108891195309170983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1572342956216000514",
+          "start": 3,
+          "username": "ilovmiiloo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108891195309170983",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3067
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108611182051684731",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ilovmiiloo: lo que no te mata te hace escribir poesía mediocre"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2108891195309170983",
+        "created_at": "2026-10-10T12:03:36.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:03:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108891195309170983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1572342956216000514",
+              "start": 3,
+              "username": "ilovmiiloo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108891195309170983",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3067
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108611182051684731",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ilovmiiloo: lo que no te mata te hace escribir poesía mediocre"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572342956216000514",
+        "conversation_id": "2108611182051684731",
+        "created_at": "2026-10-09T17:30:56.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T18:30:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108611182051684731"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108611182051684731",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 391,
+          "impression_count": 103245,
+          "like_count": 10130,
+          "quote_count": 200,
+          "reply_count": 26,
+          "retweet_count": 3067
+        },
+        "reply_settings": "everyone",
+        "text": "lo que no te mata te hace escribir poesía mediocre"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2108891195309170983",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 607,
+          "like_count": 1805,
+          "listed_count": 3,
+          "media_count": 469,
+          "tweet_count": 7558
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-20T21:52:35.000Z",
+        "description": "",
+        "id": "1572342956216000514",
+        "is_identity_verified": false,
+        "location": "☽✧.´",
+        "most_recent_tweet_id": "2108782823968542808",
+        "name": "milis",
+        "pinned_tweet_id": "1937248307203703061",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572342956216000514/1762003405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104265838949756928/yMndxRSf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10440,
+          "following_count": 380,
+          "like_count": 84447,
+          "listed_count": 21,
+          "media_count": 653,
+          "tweet_count": 17314
+        },
+        "url": "",
+        "username": "ilovmiiloo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

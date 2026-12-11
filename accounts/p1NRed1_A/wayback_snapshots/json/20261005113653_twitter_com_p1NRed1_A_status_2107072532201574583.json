@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2107072532201574583",
+    "created_at": "2026-10-05T11:36:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T12:36:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107072532201574583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1486748404176801793",
+          "start": 3,
+          "username": "carlawkano"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107072532201574583",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 304
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106823588066345270",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @carlawkano: Es brutal la persona tan extraordinariamente fea e indeseable que soy en todos los sentidos tanto el físico como el mental,…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2107072532201574583",
+        "created_at": "2026-10-05T11:36:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T12:36:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107072532201574583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1486748404176801793",
+              "start": 3,
+              "username": "carlawkano"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107072532201574583",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 304
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106823588066345270",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @carlawkano: Es brutal la persona tan extraordinariamente fea e indeseable que soy en todos los sentidos tanto el físico como el mental,…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1486748404176801793",
+        "conversation_id": "2106823588066345270",
+        "created_at": "2026-10-04T19:07:40.000Z",
+        "display_text_range": [
+          0,
+          161
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T20:07:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106823588066345270"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106823588066345270",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 99,
+          "impression_count": 16114,
+          "like_count": 1346,
+          "quote_count": 6,
+          "reply_count": 36,
+          "retweet_count": 304
+        },
+        "reply_settings": "everyone",
+        "text": "Es brutal la persona tan extraordinariamente fea e indeseable que soy en todos los sentidos tanto el físico como el mental, es una locura, nunca nadie me querrá."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2107072532201574583",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 854,
+          "following_count": 592,
+          "like_count": 1782,
+          "listed_count": 3,
+          "media_count": 467,
+          "tweet_count": 7468
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-27T17:10:28.000Z",
+        "description": "Kano鹿乃. VN. Sakura no Uta. Honkai y Houkai gakuen. Superestrella.\n\n日本語/ENG OK",
+        "id": "1486748404176801793",
+        "is_identity_verified": false,
+        "location": "🇪🇦🇦🇶🇪🇺 España",
+        "most_recent_tweet_id": "2107024803727085723",
+        "name": "Kano",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1486748404176801793/1786633124",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079955465136455682/OPWu-vrm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 815,
+          "following_count": 508,
+          "like_count": 6450,
+          "listed_count": 4,
+          "media_count": 200,
+          "tweet_count": 3866
+        },
+        "url": "",
+        "username": "carlawkano",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

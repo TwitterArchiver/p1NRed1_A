@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1590926813076676609"
+      ],
+      "media_source_tweet_id": [
+        "1590926917662015489"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "conversation_id": "2104571731671466238",
+    "created_at": "2026-09-28T13:59:36.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T14:59:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104571731671466238"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1477834022680203264",
+          "start": 3,
+          "username": "xaminals_thots"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xLS3BXYBAV",
+          "end": 135,
+          "expanded_url": "https://x.com/FREAKYPRlNCESS/status/1590926917662015489/video/1",
+          "media_key": "7_1590926813076676609",
+          "start": 112,
+          "url": "https://t.co/xLS3BXYBAV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104571731671466238",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "7_1590926813076676609"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 624
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100387024943427851",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xaminals_thots: I always think of “I think you’re having auditory hallucinations” whenever I see this video https://t.co/xLS3BXYBAV"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 56157,
+        "height": 1024,
+        "media_key": "7_1590926813076676609",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1590926813076676609/pu/img/lkdLxAm9gJ_BPTYs.jpg",
+        "public_metrics": {
+          "view_count": 2638445
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1590926813076676609/pu/vid/320x568/-IaY8aOT1K9x6PVC.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1590926813076676609/pu/vid/480x852/kj_1Psy4BFD4wkBL.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1590926813076676609/pu/vid/576x1024/IIm345kw80C_huXY.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1590926813076676609/pu/pl/H19pHVsKIlfANrIx.m3u8?tag=12&v=411"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1590926813076676609"
+          ],
+          "media_source_tweet_id": [
+            "1590926917662015489"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "conversation_id": "2104571731671466238",
+        "created_at": "2026-09-28T13:59:36.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T14:59:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104571731671466238"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1477834022680203264",
+              "start": 3,
+              "username": "xaminals_thots"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xLS3BXYBAV",
+              "end": 135,
+              "expanded_url": "https://x.com/FREAKYPRlNCESS/status/1590926917662015489/video/1",
+              "media_key": "7_1590926813076676609",
+              "start": 112,
+              "url": "https://t.co/xLS3BXYBAV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104571731671466238",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_1590926813076676609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 624
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100387024943427851",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xaminals_thots: I always think of “I think you’re having auditory hallucinations” whenever I see this video https://t.co/xLS3BXYBAV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1590926813076676609"
+          ],
+          "media_source_tweet_id": [
+            "1590926917662015489"
+          ]
+        },
+        "author_id": "1477834022680203264",
+        "conversation_id": "2100387024943427851",
+        "created_at": "2026-09-17T00:51:04.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T01:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100387024943427851"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xLS3BXYBAV",
+              "end": 115,
+              "expanded_url": "https://x.com/FREAKYPRlNCESS/status/1590926917662015489/video/1",
+              "media_key": "7_1590926813076676609",
+              "start": 92,
+              "url": "https://t.co/xLS3BXYBAV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100387024943427851",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_1590926813076676609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2865,
+          "impression_count": 1280067,
+          "like_count": 12316,
+          "quote_count": 54,
+          "reply_count": 26,
+          "retweet_count": 624
+        },
+        "reply_settings": "everyone",
+        "text": "I always think of “I think you’re having auditory hallucinations” whenever I see this video https://t.co/xLS3BXYBAV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1590926813076676609"
+          ]
+        },
+        "author_id": "2577919941",
+        "conversation_id": "1590926917662015489",
+        "created_at": "2022-11-11T04:38:29.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2022-11-11T05:08:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1590926917662015489"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/712zQg6SyW",
+              "end": 23,
+              "expanded_url": "https://x.com/FREAKYPRlNCESS/status/1590926917662015489/video/1",
+              "media_key": "7_1590926813076676609",
+              "start": 0,
+              "url": "https://t.co/712zQg6SyW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1590926917662015489",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_1590926813076676609"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1391,
+          "impression_count": 0,
+          "like_count": 14373,
+          "quote_count": 327,
+          "reply_count": 80,
+          "retweet_count": 1604
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/712zQg6SyW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2104571731671466238",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 581,
+          "like_count": 1783,
+          "listed_count": 3,
+          "media_count": 463,
+          "tweet_count": 7410
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-03T02:47:57.000Z",
+        "description": "$tream WOR$T GIRL IN AMERICA\nalso love Rosalia, Ethel Cain, Bad Bunny, Lana, Twenty One Pilots, Phoebe Bridgers",
+        "entities": {
+          "description": {
+            "cashtags": [
+              {
+                "end": 6,
+                "start": 0,
+                "tag": "tream"
+              }
+            ]
+          }
+        },
+        "id": "1477834022680203264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2104437375141286255",
+        "name": "Xander IS GOING TO CBUS 10/17 😭♥️",
+        "pinned_tweet_id": "2100387024943427851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1477834022680203264/1780627202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037901661436628992/BtdBv2Qj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 790,
+          "following_count": 877,
+          "like_count": 284204,
+          "listed_count": 1,
+          "media_count": 953,
+          "tweet_count": 23987
+        },
+        "url": "",
+        "username": "xaminals_thots",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

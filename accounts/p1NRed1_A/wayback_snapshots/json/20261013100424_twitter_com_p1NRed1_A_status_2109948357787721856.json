@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2109948357787721856",
+    "created_at": "2026-10-13T10:04:24.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T11:04:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109948357787721856"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sissynw/status…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/sissynw/status/2109518401236570329",
+          "start": 6,
+          "url": "https://t.co/c5NcHDtc0H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109948357787721856",
+    "lang": "qst",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109518401236570329",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "(-_^) https://t.co/c5NcHDtc0H"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 529766,
+        "height": 480,
+        "media_key": "13_2109518203689091072",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109518203689091072/img/76QNqBm8zyek5mzh.jpg",
+        "public_metrics": {
+          "view_count": 112521
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109518203689091072/vid/avc1/360x270/mgXf8kWPLbQ4N9Ha.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109518203689091072/vid/avc1/480x360/1mtWhNS_C0xy_5hi.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109518203689091072/vid/avc1/640x480/Qwu155lnkwfjirbt.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109518203689091072/pl/7panY0-YGw-88KAj.m3u8?tag=14"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2109948357787721856",
+        "created_at": "2026-10-13T10:04:24.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:04:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109948357787721856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sissynw/status…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/sissynw/status/2109518401236570329",
+              "start": 6,
+              "url": "https://t.co/c5NcHDtc0H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109948357787721856",
+        "lang": "qst",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109518401236570329",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "(-_^) https://t.co/c5NcHDtc0H"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109518203689091072"
+          ]
+        },
+        "author_id": "2093251845108211712",
+        "conversation_id": "2109518401236570329",
+        "created_at": "2026-10-12T05:35:54.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T06:35:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109518401236570329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gzTOGdXYiQ",
+              "end": 41,
+              "expanded_url": "https://x.com/sissynw/status/2109518401236570329/video/1",
+              "media_key": "13_2109518203689091072",
+              "start": 18,
+              "url": "https://t.co/gzTOGdXYiQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109518401236570329",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109518203689091072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1950,
+          "impression_count": 126661,
+          "like_count": 4214,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 291
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "男娘自制奶茶🧋➕尿道开发，喜欢的转 https://t.co/gzTOGdXYiQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2109948357787721856",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 613,
+          "like_count": 1811,
+          "listed_count": 3,
+          "media_count": 470,
+          "tweet_count": 7590
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T08:22:09.000Z",
+        "description": "",
+        "id": "2093251845108211712",
+        "is_identity_verified": false,
+        "location": "cxgsissy",
+        "most_recent_tweet_id": "2109518401236570329",
+        "name": "sissyMH",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093251845108211712/1791780624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093327063289929728/eAEDkl2B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3193,
+          "following_count": 0,
+          "like_count": 1,
+          "listed_count": 6,
+          "media_count": 6,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "sissynw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118699136572870656"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "conversation_id": "2118699143178969216",
+    "created_at": "2026-11-06T13:36:53.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T14:36:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118699143178969216"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4IA3RLzyB3",
+          "end": 40,
+          "expanded_url": "https://x.com/p1NRed1_A/status/2118699143178969216/photo/1",
+          "media_key": "3_2118699136572870656",
+          "start": 17,
+          "url": "https://t.co/4IA3RLzyB3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118699143178969216",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118699136572870656"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "正在全职担任死全家星唯一真神一职 https://t.co/4IA3RLzyB3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118699136572870656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcho61aUAAvCng.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118699136572870656"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "conversation_id": "2118699143178969216",
+        "created_at": "2026-11-06T13:36:53.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T14:36:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118699143178969216"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4IA3RLzyB3",
+              "end": 40,
+              "expanded_url": "https://x.com/p1NRed1_A/status/2118699143178969216/photo/1",
+              "media_key": "3_2118699136572870656",
+              "start": 17,
+              "url": "https://t.co/4IA3RLzyB3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118699143178969216",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118699136572870656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "正在全职担任死全家星唯一真神一职 https://t.co/4IA3RLzyB3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2118699143178969216",
+        "name": "咕咚",
+        "pinned_tweet_id": "2117896928134639629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117824901457543168/TG_NgFHg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 615,
+          "like_count": 1862,
+          "listed_count": 3,
+          "media_count": 498,
+          "tweet_count": 7895
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2118753965672407303",
+    "created_at": "2026-11-06T17:14:44.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T18:14:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118753965672407303"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jileshiyanshi/…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/jileshiyanshi/status/2118690008605614519",
+          "start": 11,
+          "url": "https://t.co/MMrpWLM5nv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118753965672407303",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118690008605614519",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这将成为大麻星球球歌 https://t.co/MMrpWLM5nv"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21000,
+        "height": 1280,
+        "media_key": "13_2118689744783831040",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118689744783831040/img/STKmE35KU-AufQlM.jpg",
+        "public_metrics": {
+          "view_count": 725
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118689744783831040/vid/avc1/320x568/O--itErqfSeP60TT.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118689744783831040/vid/avc1/480x852/5z5AMtp0oADXTZIJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118689744783831040/vid/avc1/720x1280/P2bH1ewCPc8RWgvF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118689744783831040/pl/8V0th2rr7HCs_MrH.m3u8?v=21a"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2118753965672407303",
+        "created_at": "2026-11-06T17:14:44.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:14:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118753965672407303"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jileshiyanshi/…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/jileshiyanshi/status/2118690008605614519",
+              "start": 11,
+              "url": "https://t.co/MMrpWLM5nv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118753965672407303",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118690008605614519",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这将成为大麻星球球歌 https://t.co/MMrpWLM5nv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118689744783831040"
+          ]
+        },
+        "author_id": "2031216746502533120",
+        "conversation_id": "2118690008605614519",
+        "created_at": "2026-11-06T13:00:36.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T14:00:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118690008605614519"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LzGWcqjuzc",
+              "end": 23,
+              "expanded_url": "https://x.com/jileshiyanshi/status/2118690008605614519/video/1",
+              "media_key": "13_2118689744783831040",
+              "start": 0,
+              "url": "https://t.co/LzGWcqjuzc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118690008605614519",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2118689744783831040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1563,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/LzGWcqjuzc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "咕咚宇宙创世神。\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "要他命三千星系",
+        "most_recent_tweet_id": "2118753965672407303",
+        "name": "咕咚",
+        "pinned_tweet_id": "2117896928134639629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118750046896467968/kggforFn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 866,
+          "following_count": 613,
+          "like_count": 1861,
+          "listed_count": 3,
+          "media_count": 501,
+          "tweet_count": 7914
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "本X账号不一定什么时候就没，请添加下方网址的telegram以及Discord以获得持续更新。以禁毒、法律教育及损害减少（harmreduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "https://jile.bid/",
+                "start": 0,
+                "url": "https://t.co/7ZLN8vxqmC"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118742621938180101",
+        "name": "极乐实验室🍀",
+        "pinned_tweet_id": "2116003547997446334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1793265727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115736195959603200/ymV01Avy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1423,
+          "following_count": 2307,
+          "like_count": 435,
+          "listed_count": 1,
+          "media_count": 24,
+          "tweet_count": 437
+        },
+        "url": "https://t.co/7ZLN8vxqmC",
+        "username": "jileshiyanshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

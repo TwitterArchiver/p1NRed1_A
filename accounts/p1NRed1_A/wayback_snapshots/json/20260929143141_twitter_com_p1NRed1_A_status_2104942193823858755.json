@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2104942193823858755",
+    "created_at": "2026-09-29T14:31:41.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T15:31:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104942193823858755"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/strangebop/sta…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/strangebop/status/2102832706329760056",
+          "start": 3,
+          "url": "https://t.co/I343o8Fpef"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104942193823858755",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102832706329760056",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "心情 https://t.co/I343o8Fpef"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17870,
+        "height": 720,
+        "media_key": "7_1206728529938960387",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1206728529938960387/pu/img/NQI_kdTyd8Ipypt6.jpg",
+        "public_metrics": {
+          "view_count": 149011
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1206728529938960387/pu/vid/320x320/bYF4HvtdhWQPFsWr.mp4?tag=10"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1206728529938960387/pu/vid/480x480/CP7n24giCQh_S6Ea.mp4?tag=10"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1206728529938960387/pu/vid/720x720/NLrSLYxBAszGm047.mp4?tag=10"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1206728529938960387/pu/pl/YarD3VB7ic4bfCbo.m3u8?tag=10&v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2104942193823858755",
+        "created_at": "2026-09-29T14:31:41.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T15:31:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104942193823858755"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/strangebop/sta…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/strangebop/status/2102832706329760056",
+              "start": 3,
+              "url": "https://t.co/I343o8Fpef"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104942193823858755",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102832706329760056",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "心情 https://t.co/I343o8Fpef"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1206728529938960387"
+          ],
+          "media_source_tweet_id": [
+            "1206728601170788352"
+          ]
+        },
+        "author_id": "854109193334173696",
+        "conversation_id": "2102832706329760056",
+        "created_at": "2026-09-23T18:49:20.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T19:49:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102832706329760056"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0VgVxoaSvd",
+              "end": 77,
+              "expanded_url": "https://x.com/jaredsoule/status/1206728601170788352/video/1",
+              "media_key": "7_1206728529938960387",
+              "start": 54,
+              "url": "https://t.co/0VgVxoaSvd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102832706329760056",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_1206728529938960387"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 996,
+          "impression_count": 81578,
+          "like_count": 4581,
+          "quote_count": 50,
+          "reply_count": 27,
+          "retweet_count": 255
+        },
+        "reply_settings": "everyone",
+        "text": "Immediately clocked her as Nurse 1 in Beauty Sleep mv https://t.co/0VgVxoaSvd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2104942193823858755",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 861,
+          "following_count": 582,
+          "like_count": 1781,
+          "listed_count": 3,
+          "media_count": 464,
+          "tweet_count": 7420
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-17T23:07:55.000Z",
+        "description": "ARTMS SHADY TWEETS",
+        "id": "854109193334173696",
+        "is_identity_verified": false,
+        "location": "22",
+        "most_recent_tweet_id": "2104699438556201039",
+        "name": "aaron",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/854109193334173696/1749764381",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1933278007676055558/v2vnfU4v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 617,
+          "following_count": 497,
+          "like_count": 31891,
+          "listed_count": 3,
+          "media_count": 3280,
+          "tweet_count": 9193
+        },
+        "url": "",
+        "username": "strangebop",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

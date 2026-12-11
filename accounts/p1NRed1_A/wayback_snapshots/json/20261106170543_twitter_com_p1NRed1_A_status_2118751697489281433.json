@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2118706246421467181",
+    "created_at": "2026-11-06T17:05:43.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T18:05:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118751697489281433"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1886242908875231232",
+          "start": 0,
+          "username": "cvsvvvvsg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118751697489281433",
+    "in_reply_to_user_id": "1886242908875231232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118751294563438682",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cvsvvvvsg 你创造了一门语言"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2118706246421467181",
+        "created_at": "2026-11-06T17:05:43.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:05:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118751697489281433"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1886242908875231232",
+              "start": 0,
+              "username": "cvsvvvvsg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118751697489281433",
+        "in_reply_to_user_id": "1886242908875231232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118751294563438682",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cvsvvvvsg 你创造了一门语言"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1886242908875231232",
+        "conversation_id": "2118706246421467181",
+        "created_at": "2026-11-06T17:04:07.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:04:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118751294563438682"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1729436345913995265",
+              "start": 0,
+              "username": "p1NRed1_A"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "35fd5bacecc4c6e5"
+        },
+        "id": "2118751294563438682",
+        "in_reply_to_user_id": "1729436345913995265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118706246421467181",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@p1NRed1_A 马多利抽卡次数的写2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "咕咚宇宙创世神。\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 12,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "要他命三千星系",
+        "most_recent_tweet_id": "2118751697489281433",
+        "name": "咕咚",
+        "pinned_tweet_id": "2117896928134639629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118750046896467968/kggforFn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 866,
+          "following_count": 613,
+          "like_count": 1861,
+          "listed_count": 3,
+          "media_count": 501,
+          "tweet_count": 7911
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-03T02:38:57.000Z",
+        "description": "",
+        "id": "1886242908875231232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118751294563438682",
+        "name": "恐怖的思薇娜",
+        "pinned_tweet_id": "2051176874102145395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886242908875231232/1785918698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115518395936591872/qM5YdRKe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 94,
+          "like_count": 388,
+          "listed_count": 1,
+          "media_count": 5,
+          "tweet_count": 430
+        },
+        "url": "",
+        "username": "cvsvvvvsg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

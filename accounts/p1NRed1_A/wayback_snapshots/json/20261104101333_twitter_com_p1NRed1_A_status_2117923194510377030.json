@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2117896928134639629",
+    "created_at": "2026-11-04T10:13:33.000Z",
+    "display_text_range": [
+      25,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T11:13:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117923194510377030"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1679788677583765505",
+          "start": 0,
+          "username": "YlYpBKkt3257198"
+        },
+        {
+          "end": 24,
+          "id": "1954211015677313024",
+          "start": 17,
+          "username": "O_044_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117923194510377030",
+    "in_reply_to_user_id": "1679788677583765505",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117922185960689822",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YlYpBKkt3257198 @O_044_ 对呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2117896928134639629",
+        "created_at": "2026-11-04T10:13:33.000Z",
+        "display_text_range": [
+          25,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T11:13:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117923194510377030"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1679788677583765505",
+              "start": 0,
+              "username": "YlYpBKkt3257198"
+            },
+            {
+              "end": 24,
+              "id": "1954211015677313024",
+              "start": 17,
+              "username": "O_044_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117923194510377030",
+        "in_reply_to_user_id": "1679788677583765505",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117922185960689822",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YlYpBKkt3257198 @O_044_ 对呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1679788677583765505",
+        "conversation_id": "2117896928134639629",
+        "created_at": "2026-11-04T10:09:32.000Z",
+        "display_text_range": [
+          19,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T11:09:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117922185960689822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1729436345913995265",
+              "start": 0,
+              "username": "p1NRed1_A"
+            },
+            {
+              "end": 18,
+              "id": "1954211015677313024",
+              "start": 11,
+              "username": "O_044_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117922185960689822",
+        "in_reply_to_user_id": "1729436345913995265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117896928134639629",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@p1NRed1_A @O_044_ 咕咚？你换头像了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2117923194510377030",
+        "name": "咕咚",
+        "pinned_tweet_id": "2117896928134639629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117824901457543168/TG_NgFHg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 618,
+          "like_count": 1862,
+          "listed_count": 3,
+          "media_count": 493,
+          "tweet_count": 7865
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-14T09:43:50.000Z",
+        "description": "我与我周旋久，宁作我\n小號@watermelon1byh\n（毛粉🌟（香港人）粤／普都会说 Know a little English 日本語を少し知っている\n政治零分 学习中 喜欢我的反对我的都可以私信找我互fo🥰叫我润之兄 东叔 腊哥都行（停更一年了）\n抑郁四年 吃药三年 病情反复无常（暂无自杀倾向）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 13,
+                "username": "watermelon1byh"
+              }
+            ]
+          }
+        },
+        "id": "1679788677583765505",
+        "is_identity_verified": false,
+        "location": "延安",
+        "most_recent_tweet_id": "2117923195332522094",
+        "name": "毛润之 Mao Zedong",
+        "pinned_tweet_id": "2089977287076888969",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679788677583765505/1786296974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1924727739220951041/hFlBgl8J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3200,
+          "following_count": 1345,
+          "like_count": 44707,
+          "listed_count": 8,
+          "media_count": 612,
+          "tweet_count": 16340
+        },
+        "url": "",
+        "username": "YlYpBKkt3257198",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T15:59:58.000Z",
+        "description": "自言自语@p1NRed1_A",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 4,
+                "username": "p1NRed1_A"
+              }
+            ]
+          }
+        },
+        "id": "1954211015677313024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117825035679469700",
+        "name": "咕咚2",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954211015677313024/1754755860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117825018545786880/bDgKqKIO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 27,
+          "like_count": 82,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 69
+        },
+        "url": "",
+        "username": "O_044_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

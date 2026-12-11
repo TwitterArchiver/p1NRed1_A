@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2102069007754944512"
+      ],
+      "media_source_tweet_id": [
+        "2102069083470520617"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "conversation_id": "2102424249181028738",
+    "created_at": "2026-09-22T15:46:16.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T16:46:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102424249181028738"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1512776282517520384",
+          "start": 3,
+          "username": "tunaey1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TGbl2lm48a",
+          "end": 36,
+          "expanded_url": "https://x.com/tunaey1/status/2102069083470520617/video/1",
+          "media_key": "13_2102069007754944512",
+          "start": 13,
+          "url": "https://t.co/TGbl2lm48a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102424249181028738",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2102069007754944512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 119
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102069083470520617",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tunaey1: https://t.co/TGbl2lm48a"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26200,
+        "height": 480,
+        "media_key": "13_2102069007754944512",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2102069007754944512/img/pfl5R6VoX-TXlySj.jpg",
+        "public_metrics": {
+          "view_count": 96465
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102069007754944512/vid/avc1/478x270/MkzV7jyL2fnlN9iQ.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102069007754944512/vid/avc1/638x360/jR_HXfbRhMsgH8YI.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102069007754944512/vid/avc1/852x480/yjxdiRPVMg6fGaHW.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2102069007754944512/pl/ruoSPQWsMsT7yZMt.m3u8"
+          }
+        ],
+        "width": 852
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2102069007754944512"
+          ],
+          "media_source_tweet_id": [
+            "2102069083470520617"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "conversation_id": "2102424249181028738",
+        "created_at": "2026-09-22T15:46:16.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T16:46:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102424249181028738"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1512776282517520384",
+              "start": 3,
+              "username": "tunaey1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TGbl2lm48a",
+              "end": 36,
+              "expanded_url": "https://x.com/tunaey1/status/2102069083470520617/video/1",
+              "media_key": "13_2102069007754944512",
+              "start": 13,
+              "url": "https://t.co/TGbl2lm48a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102424249181028738",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2102069007754944512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 119
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102069083470520617",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tunaey1: https://t.co/TGbl2lm48a"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2102069007754944512"
+          ]
+        },
+        "author_id": "1512776282517520384",
+        "conversation_id": "2102069083470520617",
+        "created_at": "2026-09-21T16:14:58.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T17:14:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2102069083470520617"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TGbl2lm48a",
+              "end": 23,
+              "expanded_url": "https://x.com/tunaey1/status/2102069083470520617/video/1",
+              "media_key": "13_2102069007754944512",
+              "start": 0,
+              "url": "https://t.co/TGbl2lm48a"
+            },
+            {
+              "display_url": "x.com/L00ktoTend/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/L00ktoTend/status/2101747844717679068",
+              "start": 24,
+              "url": "https://t.co/oFDLbpeSLP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102069083470520617",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2102069007754944512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 636,
+          "impression_count": 93483,
+          "like_count": 1277,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 120
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101747844717679068",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/TGbl2lm48a https://t.co/oFDLbpeSLP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2102424249181028738",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 817,
+          "following_count": 575,
+          "like_count": 1785,
+          "listed_count": 3,
+          "media_count": 454,
+          "tweet_count": 7360
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-09T12:56:09.000Z",
+        "description": "👋hi i was just born🤸🌈🍭🌞😊",
+        "id": "1512776282517520384",
+        "is_identity_verified": false,
+        "location": "istanbul",
+        "most_recent_tweet_id": "2102421095651688667",
+        "name": "💖yeter💖",
+        "pinned_tweet_id": "2085534072336425446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1512776282517520384/1784422391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091512810874236928/u4ndxNha_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 278,
+          "like_count": 13098,
+          "listed_count": 2,
+          "media_count": 729,
+          "tweet_count": 4713
+        },
+        "url": "",
+        "username": "tunaey1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

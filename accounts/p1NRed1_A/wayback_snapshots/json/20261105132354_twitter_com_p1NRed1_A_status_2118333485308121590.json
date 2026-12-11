@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2118333485308121590",
+    "created_at": "2026-11-05T13:23:54.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:23:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118333485308121590"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/enoki_90/statu…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/enoki_90/status/2117610128916746454",
+          "start": 2,
+          "url": "https://t.co/RixGOXoWcl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118333485308121590",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117610128916746454",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我 https://t.co/RixGOXoWcl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17855,
+        "height": 1280,
+        "media_key": "13_2117610098524884993",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117610098524884993/img/pCsq4Lod4YWXe40O.jpg",
+        "public_metrics": {
+          "view_count": 50172
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117610098524884993/vid/avc1/320x568/lnVeu5G14zTEoA3L.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117610098524884993/vid/avc1/480x852/r0T4WA8BsIv4j72Q.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117610098524884993/vid/avc1/720x1280/QDhq94jEm07pN9xI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117610098524884993/pl/F-rGamNBpElgzLln.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2118333485308121590",
+        "created_at": "2026-11-05T13:23:54.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:23:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118333485308121590"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/enoki_90/statu…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/enoki_90/status/2117610128916746454",
+              "start": 2,
+              "url": "https://t.co/RixGOXoWcl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118333485308121590",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117610128916746454",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我 https://t.co/RixGOXoWcl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117610098524884993"
+          ]
+        },
+        "author_id": "1576234406599364608",
+        "conversation_id": "2117610128916746454",
+        "created_at": "2026-11-03T13:29:32.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T14:29:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117610128916746454"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 0,
+              "tag": "ALLNet緊急メンテナンスの理由だと思うもの"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Qm47bXVPl0",
+              "end": 48,
+              "expanded_url": "https://x.com/enoki_90/status/2117610128916746454/video/1",
+              "media_key": "13_2117610098524884993",
+              "start": 25,
+              "url": "https://t.co/Qm47bXVPl0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117610128916746454",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2117610098524884993"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 546,
+          "impression_count": 114301,
+          "like_count": 2002,
+          "quote_count": 23,
+          "reply_count": 1,
+          "retweet_count": 402
+        },
+        "reply_settings": "everyone",
+        "text": "#ALLNet緊急メンテナンスの理由だと思うもの https://t.co/Qm47bXVPl0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2118333485308121590",
+        "name": "咕咚",
+        "pinned_tweet_id": "2117896928134639629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117824901457543168/TG_NgFHg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 867,
+          "following_count": 617,
+          "like_count": 1862,
+          "listed_count": 3,
+          "media_count": 497,
+          "tweet_count": 7880
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-01T15:35:50.000Z",
+        "description": "ウニべ枠平均17.58 匠20.5 麻雀 リバリバ 百合好き サブ @enoki_90_sub",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 34,
+                "username": "enoki_90_sub"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@enoki_90?si=7…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@enoki_90?si=7ESfPGwb-Wnx-_jd",
+                "start": 0,
+                "url": "https://t.co/e1DMicpF9x"
+              }
+            ]
+          }
+        },
+        "id": "1576234406599364608",
+        "is_identity_verified": false,
+        "location": "兵庫大阪",
+        "most_recent_tweet_id": "2118320251154936236",
+        "name": "えのき",
+        "pinned_tweet_id": "2033948861782524119",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1576234406599364608/1758934608",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1968683465945362432/VzDNIlbl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1227,
+          "following_count": 1509,
+          "like_count": 42501,
+          "listed_count": 4,
+          "media_count": 2616,
+          "tweet_count": 13977
+        },
+        "url": "https://t.co/e1DMicpF9x",
+        "username": "enoki_90",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

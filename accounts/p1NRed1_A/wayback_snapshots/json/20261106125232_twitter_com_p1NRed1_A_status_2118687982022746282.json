@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2118687982022746282",
+    "created_at": "2026-11-06T12:52:32.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T13:52:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118687982022746282"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/traumapiggy/st…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/traumapiggy/status/2117897570408173826",
+          "start": 2,
+          "url": "https://t.co/ML71oQIWkp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118687982022746282",
+    "lang": "qst",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117897570408173826",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "。 https://t.co/ML71oQIWkp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20788,
+        "height": 1272,
+        "media_key": "13_2117485443746820096",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117485443746820096/img/JsT8KeBd6_AtXpww.jpg",
+        "public_metrics": {
+          "view_count": 3999573
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117485443746820096/vid/avc1/320x568/Mv_yPypj7B3vvqTP.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117485443746820096/vid/avc1/480x852/XWU2oeUoWEBC3GIq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117485443746820096/vid/avc1/716x1272/65ifOUzCMG4f6nXR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117485443746820096/pl/iF5VsHtfD9JrrVdX.m3u8"
+          }
+        ],
+        "width": 716
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2118687982022746282",
+        "created_at": "2026-11-06T12:52:32.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:52:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118687982022746282"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/traumapiggy/st…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/traumapiggy/status/2117897570408173826",
+              "start": 2,
+              "url": "https://t.co/ML71oQIWkp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118687982022746282",
+        "lang": "qst",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117897570408173826",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "。 https://t.co/ML71oQIWkp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117485443746820096"
+          ],
+          "media_source_tweet_id": [
+            "2117485470083092575"
+          ]
+        },
+        "author_id": "2105499191673749504",
+        "conversation_id": "2117897570408173826",
+        "created_at": "2026-11-04T08:31:44.000Z",
+        "display_text_range": [
+          0,
+          227
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T09:31:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117897570408173826"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 137,
+              "start": 129,
+              "tag": "fakeboy"
+            },
+            {
+              "end": 194,
+              "start": 181,
+              "tag": "dykebreaking"
+            },
+            {
+              "end": 203,
+              "start": 195,
+              "tag": "detrans"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wK6uqMYO6t",
+              "end": 227,
+              "expanded_url": "https://x.com/Papi767302/status/2117485470083092575/video/1",
+              "media_key": "13_2117485443746820096",
+              "start": 204,
+              "url": "https://t.co/wK6uqMYO6t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117897570408173826",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2117485443746820096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 13345,
+          "impression_count": 1139369,
+          "like_count": 20812,
+          "quote_count": 15,
+          "reply_count": 33,
+          "retweet_count": 1205
+        },
+        "reply_settings": "everyone",
+        "text": "When he wants me to show how devoted I am to me, he loads a weapon or gets a sharp knife and whatever he picks he puts in my wet #fakeboy pussy while he gives me conversion therapy #dykebreaking #detrans https://t.co/wK6uqMYO6t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2118687982022746282",
+        "name": "咕咚",
+        "pinned_tweet_id": "2117896928134639629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117824901457543168/TG_NgFHg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 616,
+          "like_count": 1862,
+          "listed_count": 3,
+          "media_count": 497,
+          "tweet_count": 7891
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T03:28:09.000Z",
+        "description": "Taken by my rabbit\nDetrans, dykebreaker, foid, libtard switch\nDMs open (check pinned)\n20’s | 18+",
+        "id": "2105499191673749504",
+        "is_identity_verified": false,
+        "location": "Dying and dead dove eater",
+        "most_recent_tweet_id": "2118687175521050752",
+        "name": "Menace",
+        "pinned_tweet_id": "2118259553393688639",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105502113875005440/ky4UpM0q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2695,
+          "following_count": 144,
+          "like_count": 504,
+          "listed_count": 3,
+          "media_count": 108,
+          "tweet_count": 415
+        },
+        "url": "",
+        "username": "Traumapiggy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2117959575072829871",
+    "created_at": "2026-11-04T12:38:07.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T13:38:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117959575072829871"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tanoc_official…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/tanoc_official/status/2117814090932384072",
+          "start": 16,
+          "url": "https://t.co/HknYlgTama"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117959575072829871",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117814090932384072",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好喜欢这种宛如施工现场般的音乐 https://t.co/HknYlgTama"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28261,
+        "height": 1080,
+        "media_key": "13_2117647082614059008",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117647082614059008/img/_cY8odtIIUewluwg.jpg",
+        "public_metrics": {
+          "view_count": 9411
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117647082614059008/vid/avc1/320x320/ZKUUA_ehLq_8AtoE.mp4"
+          },
+          {
+            "bit_rate": 8768000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117647082614059008/vid/avc1/1080x1080/0_bvB350dT8CQ9EN.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117647082614059008/pl/Nzcqx_OVrvwHBVnk.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117647082614059008/vid/avc1/540x540/3ZOfNX6pNkkZeBOb.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117647082614059008/vid/avc1/720x720/BCnwETzgVz9ehGBm.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2117959575072829871",
+        "created_at": "2026-11-04T12:38:07.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:38:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117959575072829871"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tanoc_official…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/tanoc_official/status/2117814090932384072",
+              "start": 16,
+              "url": "https://t.co/HknYlgTama"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117959575072829871",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117814090932384072",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好喜欢这种宛如施工现场般的音乐 https://t.co/HknYlgTama"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117647082614059008"
+          ]
+        },
+        "author_id": "500649442",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117814090932384072",
+        "created_at": "2026-11-04T03:00:01.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117814090932384072"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 43,
+              "start": 37,
+              "tag": "tanoc"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rwBgjRtKjm",
+              "end": 67,
+              "expanded_url": "https://x.com/tanoc_official/status/2117814090932384072/video/1",
+              "media_key": "13_2117647082614059008",
+              "start": 44,
+              "url": "https://t.co/rwBgjRtKjm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117814090932384072",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "description": "",
+            "media_key": "13_2117647082614059008",
+            "title": ""
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 101,
+          "impression_count": 36557,
+          "like_count": 1033,
+          "quote_count": 58,
+          "reply_count": 0,
+          "retweet_count": 334
+        },
+        "reply_settings": "everyone",
+        "text": "Laur - LOCO\n\n2026.11.06 NEW RELEASE\n\n#tanoc https://t.co/rwBgjRtKjm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2117959575072829871",
+        "name": "咕咚",
+        "pinned_tweet_id": "2117896928134639629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117824901457543168/TG_NgFHg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 618,
+          "like_count": 1862,
+          "listed_count": 3,
+          "media_count": 494,
+          "tweet_count": 7867
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-02-23T10:12:20.000Z",
+        "description": "音楽制作集団 HARDCORE TANO*C\nYouTube https://t.co/6XuF0S8GXv\n公式ハッシュタグ #tanoc \nファンアート #たのあーと\n部活 #tanocペク部",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 70,
+                "start": 64,
+                "tag": "tanoc"
+              },
+              {
+                "end": 85,
+                "start": 79,
+                "tag": "たのあーと"
+              },
+              {
+                "end": 98,
+                "start": 89,
+                "tag": "tanocペク部"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/@tanoc_official",
+                "end": 54,
+                "expanded_url": "https://www.youtube.com/@tanoc_official",
+                "start": 31,
+                "url": "https://t.co/6XuF0S8GXv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tano-c.net",
+                "end": 23,
+                "expanded_url": "https://tano-c.net/",
+                "start": 0,
+                "url": "https://t.co/RWf4EIu5sZ"
+              }
+            ]
+          }
+        },
+        "id": "500649442",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2117947643871809659",
+        "name": "HARDCORE TANO*C",
+        "pinned_tweet_id": "2111059928618287268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/500649442/1792412792",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1084393916391014400/nNIF3aPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 106699,
+          "following_count": 55,
+          "like_count": 2,
+          "listed_count": 532,
+          "media_count": 3230,
+          "tweet_count": 4692
+        },
+        "url": "https://t.co/RWf4EIu5sZ",
+        "username": "tanoc_official",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2107064686147747972",
+    "created_at": "2026-10-05T11:05:43.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T12:05:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107064686147747972"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1976015046061817858",
+          "start": 3,
+          "username": "gordomoquiento"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107064686147747972",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3478
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106789689231638919",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gordomoquiento: Fumo marihuana para quemarme las neuronas porque soy tan inteligente que no puedo integrarme en la sociedad naturalmente"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2107064686147747972",
+        "created_at": "2026-10-05T11:05:43.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T12:05:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107064686147747972"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1976015046061817858",
+              "start": 3,
+              "username": "gordomoquiento"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107064686147747972",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3478
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106789689231638919",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gordomoquiento: Fumo marihuana para quemarme las neuronas porque soy tan inteligente que no puedo integrarme en la sociedad naturalmente"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1976015046061817858",
+        "conversation_id": "2106789689231638919",
+        "created_at": "2026-10-04T16:52:58.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T17:52:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106789689231638919"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106789689231638919",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 929,
+          "impression_count": 244438,
+          "like_count": 20182,
+          "quote_count": 154,
+          "reply_count": 95,
+          "retweet_count": 3478
+        },
+        "reply_settings": "everyone",
+        "text": "Fumo marihuana para quemarme las neuronas porque soy tan inteligente que no puedo integrarme en la sociedad naturalmente"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2107064686147747972",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 854,
+          "following_count": 592,
+          "like_count": 1782,
+          "listed_count": 3,
+          "media_count": 467,
+          "tweet_count": 7465
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-08T20:03:20.000Z",
+        "description": "🇺🇾\nSoy la abstinencia de Jack",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/tuskiuf?igsh=a…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/tuskiuf?igsh=azhveW9tcnRjcGp6",
+                "start": 0,
+                "url": "https://t.co/KzWbJbv8nj"
+              }
+            ]
+          }
+        },
+        "id": "1976015046061817858",
+        "is_identity_verified": false,
+        "location": "Jeffrey Epstein's room",
+        "most_recent_tweet_id": "2107014354554257701",
+        "name": "ninio fiestas",
+        "pinned_tweet_id": "2080963299017883849",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1976015046061817858/1790299459",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106935209014800384/-myAvGBq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 472,
+          "following_count": 630,
+          "like_count": 21320,
+          "listed_count": 1,
+          "media_count": 174,
+          "tweet_count": 5396
+        },
+        "url": "https://t.co/KzWbJbv8nj",
+        "username": "gordomoquiento",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2104933192780407229",
+    "created_at": "2026-09-29T13:55:55.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T14:55:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104933192780407229"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1975652243803181056",
+          "start": 3,
+          "username": "nanqnaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104933192780407229",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 863
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104686615947812971",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nanqnaa: hay personas q se levantan y genuinamente lo primero que piensan es en el suicidio"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2104933192780407229",
+        "created_at": "2026-09-29T13:55:55.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T14:55:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104933192780407229"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1975652243803181056",
+              "start": 3,
+              "username": "nanqnaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104933192780407229",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 863
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104686615947812971",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nanqnaa: hay personas q se levantan y genuinamente lo primero que piensan es en el suicidio"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1975652243803181056",
+        "conversation_id": "2104686615947812971",
+        "created_at": "2026-09-28T21:36:07.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T22:36:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104686615947812971"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104686615947812971",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 193,
+          "impression_count": 57788,
+          "like_count": 5813,
+          "quote_count": 229,
+          "reply_count": 49,
+          "retweet_count": 863
+        },
+        "reply_settings": "everyone",
+        "text": "hay personas q se levantan y genuinamente lo primero que piensan es en el suicidio"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2104933192780407229",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 861,
+          "following_count": 582,
+          "like_count": 1781,
+          "listed_count": 3,
+          "media_count": 464,
+          "tweet_count": 7418
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-07T20:00:01.000Z",
+        "description": "gorda ijadeputa de #shedtwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 27,
+                "start": 19,
+                "tag": "shedtwt"
+              }
+            ]
+          }
+        },
+        "id": "1975652243803181056",
+        "is_identity_verified": false,
+        "location": "megacarcel de soacha",
+        "most_recent_tweet_id": "2104874831699230883",
+        "name": "nana zurda socialista",
+        "pinned_tweet_id": "2093951330700190064",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1975652243803181056/1789878446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101526059644542976/gKKInDYJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159,
+          "following_count": 150,
+          "like_count": 11045,
+          "listed_count": 1,
+          "media_count": 90,
+          "tweet_count": 1725
+        },
+        "url": "",
+        "username": "nanqnaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

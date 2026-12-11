@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108637975022055424"
+      ],
+      "media_source_tweet_id": [
+        "2108638011990634956"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108806475204444581",
+    "created_at": "2026-10-10T06:26:58.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T07:26:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108806475204444581"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1941929194759614464",
+          "start": 3,
+          "username": "junkyoddity"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/siWuj2zkKN",
+          "end": 53,
+          "expanded_url": "https://x.com/junkyoddity/status/2108638011990634956/video/1",
+          "media_key": "13_2108637975022055424",
+          "start": 30,
+          "url": "https://t.co/siWuj2zkKN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108806475204444581",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2108637975022055424"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1037
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108638011990634956",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @junkyoddity: Notice me!!! https://t.co/siWuj2zkKN"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16166,
+        "height": 720,
+        "media_key": "13_2108637975022055424",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108637975022055424/img/I9MLzyEC-4iAwzOl.jpg",
+        "public_metrics": {
+          "view_count": 15929
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108637975022055424/vid/avc1/324x270/FdmB2kW25oo1qQ_J.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108637975022055424/vid/avc1/432x360/J0uni4fFGmP2BhKh.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108637975022055424/vid/avc1/864x720/tt6T5Dwk2T---ws2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108637975022055424/pl/rsEYd_lgq3BNaAfi.m3u8?v=cfc"
+          }
+        ],
+        "width": 864
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108637975022055424"
+          ],
+          "media_source_tweet_id": [
+            "2108638011990634956"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108806475204444581",
+        "created_at": "2026-10-10T06:26:58.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T07:26:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108806475204444581"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1941929194759614464",
+              "start": 3,
+              "username": "junkyoddity"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/siWuj2zkKN",
+              "end": 53,
+              "expanded_url": "https://x.com/junkyoddity/status/2108638011990634956/video/1",
+              "media_key": "13_2108637975022055424",
+              "start": 30,
+              "url": "https://t.co/siWuj2zkKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108806475204444581",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2108637975022055424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1037
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108638011990634956",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @junkyoddity: Notice me!!! https://t.co/siWuj2zkKN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108637975022055424"
+          ]
+        },
+        "author_id": "1941929194759614464",
+        "conversation_id": "2108638011990634956",
+        "created_at": "2026-10-09T19:17:33.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T20:17:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108638011990634956"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/siWuj2zkKN",
+              "end": 36,
+              "expanded_url": "https://x.com/junkyoddity/status/2108638011990634956/video/1",
+              "media_key": "13_2108637975022055424",
+              "start": 13,
+              "url": "https://t.co/siWuj2zkKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108638011990634956",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2108637975022055424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1303,
+          "impression_count": 28871,
+          "like_count": 5538,
+          "quote_count": 4,
+          "reply_count": 14,
+          "retweet_count": 1037
+        },
+        "reply_settings": "everyone",
+        "text": "Notice me!!! https://t.co/siWuj2zkKN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2108806475204444581",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 606,
+          "like_count": 1801,
+          "listed_count": 3,
+          "media_count": 468,
+          "tweet_count": 7544
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-06T18:36:22.000Z",
+        "description": "⋆˙⟡ᴍᴀʀʏ/ᴀɴɢᴇʟ 🍭‧₊˚🌈𝐻𝑒／𝒮𝒽𝑒／𝒯𝒽𝑒𝓎✦ ݁˖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "toyhou.se/0dd1tyCLUB",
+                "end": 23,
+                "expanded_url": "https://toyhou.se/0dd1tyCLUB",
+                "start": 0,
+                "url": "https://t.co/ZXsCeaE2OD"
+              }
+            ]
+          }
+        },
+        "id": "1941929194759614464",
+        "is_identity_verified": false,
+        "location": "𝐏𝐫𝐨/𝐃𝐚𝐫𝐤𝐬𝐡𝐢𝐩 𝐃𝐍𝐈",
+        "most_recent_tweet_id": "2108799396586606848",
+        "name": "‧₊ 💓🌈A⃞ɳg𝐞Ł🪽˚⊹",
+        "pinned_tweet_id": "2108638011990634956",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1941929194759614464/1772873021",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108798642303746048/xE7kbFyH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2213,
+          "following_count": 143,
+          "like_count": 1620,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 294
+        },
+        "url": "https://t.co/ZXsCeaE2OD",
+        "username": "junkyoddity",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

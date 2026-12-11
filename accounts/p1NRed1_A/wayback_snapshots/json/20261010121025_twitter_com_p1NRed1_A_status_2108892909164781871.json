@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2108892909164781871",
+    "created_at": "2026-10-10T12:10:25.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T13:10:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108892909164781871"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1471062400422002690",
+          "start": 3,
+          "username": "qeqeqaw"
+        },
+        {
+          "end": 24,
+          "id": "463086164",
+          "start": 13,
+          "username": "cloversize"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108892909164781871",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108627933178860008",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @qeqeqaw: @cloversize я запрещаю на меня мастурбировать"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2108892909164781871",
+        "created_at": "2026-10-10T12:10:25.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:10:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108892909164781871"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1471062400422002690",
+              "start": 3,
+              "username": "qeqeqaw"
+            },
+            {
+              "end": 24,
+              "id": "463086164",
+              "start": 13,
+              "username": "cloversize"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108892909164781871",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108627933178860008",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @qeqeqaw: @cloversize я запрещаю на меня мастурбировать"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1471062400422002690",
+        "conversation_id": "2108594017894355204",
+        "created_at": "2026-10-09T18:37:30.000Z",
+        "display_text_range": [
+          12,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T19:37:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108627933178860008"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "463086164",
+              "start": 0,
+              "username": "cloversize"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108627933178860008",
+        "in_reply_to_user_id": "463086164",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 24633,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108627054740509014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cloversize я запрещаю на меня мастурбировать"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2108892909164781871",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 863,
+          "following_count": 607,
+          "like_count": 1805,
+          "listed_count": 3,
+          "media_count": 469,
+          "tweet_count": 7561
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-15T10:21:03.000Z",
+        "description": "glaza glaza polzyt polzyt",
+        "id": "1471062400422002690",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108885929670910164",
+        "name": "лиза донки конг",
+        "pinned_tweet_id": "2071013919393534099",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1471062400422002690/1782499419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002874058270978048/RxJpSJ7N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 298,
+          "following_count": 159,
+          "like_count": 11452,
+          "listed_count": 2,
+          "media_count": 166,
+          "tweet_count": 1438
+        },
+        "url": "",
+        "username": "qeqeqaw",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-01-13T18:13:16.000Z",
+        "description": "",
+        "id": "463086164",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108889335034491340",
+        "name": "CloverSize",
+        "pinned_tweet_id": "2002137199714971709",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/463086164/1614457370",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1353836013718802433/W6FvB9Km_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72,
+          "following_count": 275,
+          "like_count": 21232,
+          "listed_count": 93,
+          "media_count": 55,
+          "tweet_count": 5414
+        },
+        "url": "",
+        "username": "cloversize",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2118665586691670232",
+    "created_at": "2026-11-06T11:26:24.000Z",
+    "display_text_range": [
+      8,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T12:26:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118666303217242329"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1724632804141785088",
+          "start": 0,
+          "username": "wdswbb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118666303217242329",
+    "in_reply_to_user_id": "1724632804141785088",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118665586691670232",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wdswbb 1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1589,
+        "media_key": "3_2118665563019104256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcDGrmbUAAS8iz.jpg",
+        "width": 1081
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2118665586691670232",
+        "created_at": "2026-11-06T11:26:24.000Z",
+        "display_text_range": [
+          8,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:26:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118666303217242329"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1724632804141785088",
+              "start": 0,
+              "username": "wdswbb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118666303217242329",
+        "in_reply_to_user_id": "1724632804141785088",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118665586691670232",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wdswbb 1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118665563019104256"
+          ]
+        },
+        "author_id": "1724632804141785088",
+        "conversation_id": "2118665586691670232",
+        "created_at": "2026-11-06T11:23:33.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T12:23:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118665586691670232"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aco6kxxPiL",
+              "end": 28,
+              "expanded_url": "https://x.com/wdswbb/status/2118665586691670232/photo/1",
+              "media_key": "3_2118665563019104256",
+              "start": 5,
+              "url": "https://t.co/aco6kxxPiL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118665586691670232",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118665563019104256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "广东约死 https://t.co/aco6kxxPiL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2118666303217242329",
+        "name": "咕咚",
+        "pinned_tweet_id": "2117896928134639629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117824901457543168/TG_NgFHg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 868,
+          "following_count": 616,
+          "like_count": 1862,
+          "listed_count": 3,
+          "media_count": 497,
+          "tweet_count": 7884
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-15T03:38:05.000Z",
+        "description": "",
+        "id": "1724632804141785088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118665586691670232",
+        "name": "LC",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1724632804141785088/1709880321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787033321375145984/K8Xfgv2K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1050,
+          "following_count": 137,
+          "like_count": 2660,
+          "listed_count": 4,
+          "media_count": 153,
+          "tweet_count": 1102
+        },
+        "url": "",
+        "username": "wdswbb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

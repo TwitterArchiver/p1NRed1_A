@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1893253576996102144"
+      ],
+      "media_source_tweet_id": [
+        "1893253913802862822"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "conversation_id": "1893261044920857030",
+    "created_at": "2025-02-22T11:26:22.000Z",
+    "edit_controls": {
+      "editable_until": "2025-02-22T12:26:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "1893261044920857030"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1871162692096163840",
+          "start": 3,
+          "username": "tojinoa2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bGIsuopsOY",
+          "end": 37,
+          "expanded_url": "https://x.com/tojinoa2/status/1893253913802862822/photo/1",
+          "media_key": "3_1893253576996102144",
+          "start": 14,
+          "url": "https://t.co/bGIsuopsOY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "1893261044920857030",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "1893253913802862822",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tojinoa2: https://t.co/bGIsuopsOY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3670,
+        "media_key": "3_1893253576996102144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GkYwGO6XIAA4nDW.jpg",
+        "width": 2753
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1893253576996102144"
+          ],
+          "media_source_tweet_id": [
+            "1893253913802862822"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "conversation_id": "1893261044920857030",
+        "created_at": "2025-02-22T11:26:22.000Z",
+        "edit_controls": {
+          "editable_until": "2025-02-22T12:26:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1893261044920857030"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1871162692096163840",
+              "start": 3,
+              "username": "tojinoa2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bGIsuopsOY",
+              "end": 37,
+              "expanded_url": "https://x.com/tojinoa2/status/1893253913802862822/photo/1",
+              "media_key": "3_1893253576996102144",
+              "start": 14,
+              "url": "https://t.co/bGIsuopsOY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1893261044920857030",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "1893253913802862822",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tojinoa2: https://t.co/bGIsuopsOY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1893253576996102144"
+          ]
+        },
+        "author_id": "1871162692096163840",
+        "conversation_id": "1893253913802862822",
+        "created_at": "2025-02-22T10:58:02.000Z",
+        "edit_controls": {
+          "editable_until": "2025-02-22T11:58:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1893253913802862822"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bGIsuopsOY",
+              "end": 23,
+              "expanded_url": "https://x.com/tojinoa2/status/1893253913802862822/photo/1",
+              "media_key": "3_1893253576996102144",
+              "start": 0,
+              "url": "https://t.co/bGIsuopsOY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1893253913802862822",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/bGIsuopsOY"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "",
+        "id": "1729436345913995265",
+        "location": "天国",
+        "name": "咕咚",
+        "pinned_tweet_id": "1847173258568982904",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1889564810410627072/YnTsykE-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 308,
+          "like_count": 1080,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 3317
+        },
+        "username": "p1NRed1_A",
+        "verified": false
+      },
+      {
+        "created_at": "2024-12-23T11:55:36.000Z",
+        "description": "自由人の宝箱です",
+        "id": "1871162692096163840",
+        "name": "hiri",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1890688414921719808/pXhXoUpv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 4,
+          "like_count": 71,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 34
+        },
+        "username": "tojinoa2",
+        "verified": false
+      }
+    ]
+  }
+}

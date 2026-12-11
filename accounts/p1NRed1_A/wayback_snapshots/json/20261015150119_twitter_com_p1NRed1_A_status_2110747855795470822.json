@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2110747855795470822",
+    "created_at": "2026-10-15T15:01:19.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T16:01:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110747855795470822"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1701315811405676544",
+          "start": 3,
+          "username": "gozodochilde"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110747855795470822",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 538
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110496476455674290",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gozodochilde: Acender cigarro com cigarro sao coisas mais belas e íntimas do que vocês imaginam"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2110747855795470822",
+        "created_at": "2026-10-15T15:01:19.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:01:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110747855795470822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1701315811405676544",
+              "start": 3,
+              "username": "gozodochilde"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110747855795470822",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 538
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110496476455674290",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gozodochilde: Acender cigarro com cigarro sao coisas mais belas e íntimas do que vocês imaginam"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1701315811405676544",
+        "conversation_id": "2110496476455674290",
+        "created_at": "2026-10-14T22:22:25.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T23:22:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110496476455674290"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110496476455674290",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 44,
+          "impression_count": 12935,
+          "like_count": 1881,
+          "quote_count": 47,
+          "reply_count": 19,
+          "retweet_count": 538
+        },
+        "reply_settings": "everyone",
+        "text": "Acender cigarro com cigarro sao coisas mais belas e íntimas do que vocês imaginam"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2110747855795470822",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 614,
+          "like_count": 1818,
+          "listed_count": 3,
+          "media_count": 471,
+          "tweet_count": 7611
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-11T19:24:42.000Z",
+        "description": "♱ ⊹ ۪ ࣪ ꒰ No alarms and no surprises | ele/dele 𖤐 ࣪ ׅ\n#emotwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 61,
+                "start": 54,
+                "tag": "emotwt"
+              }
+            ]
+          }
+        },
+        "id": "1701315811405676544",
+        "is_identity_verified": false,
+        "location": ":3",
+        "most_recent_tweet_id": "2110611861863383378",
+        "name": "🐁 Ash 𖤐",
+        "pinned_tweet_id": "2091026923925200940",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1701315811405676544/1772094357",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110491847030079488/sb8KCiuG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3091,
+          "following_count": 1874,
+          "like_count": 29481,
+          "listed_count": 34,
+          "media_count": 2061,
+          "tweet_count": 36365
+        },
+        "url": "",
+        "username": "gozodochilde",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

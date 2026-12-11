@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2101173646048088064"
+      ],
+      "media_source_tweet_id": [
+        "2101173667011182838"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2102357766732157044",
+    "created_at": "2026-09-22T11:22:06.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-22T12:22:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102357766732157044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1906822898561814528",
+          "start": 3,
+          "username": "_Nattotto_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nwCg9AELx4",
+          "end": 65,
+          "expanded_url": "https://x.com/_Nattotto_/status/2101173667011182838/video/1",
+          "media_key": "13_2101173646048088064",
+          "start": 42,
+          "url": "https://t.co/nwCg9AELx4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102357766732157044",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2101173646048088064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 673
+    },
+    "referenced_tweets": [
+      {
+        "id": "2101173667011182838",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_Nattotto_: のかのか裏の運手組んだけどやることが忙しすぎてこれ https://t.co/nwCg9AELx4"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19178,
+        "height": 416,
+        "media_key": "13_2101173646048088064",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2101173646048088064/img/Ap1weEL7GT9olUPH.jpg",
+        "public_metrics": {
+          "view_count": 754779
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101173646048088064/vid/avc1/486x270/yM1v_mokezbUWJhN.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101173646048088064/vid/avc1/750x416/qjuO33l1GLYAZ9Sz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2101173646048088064/pl/9BC340EOWvwa-8xp.m3u8?v=cfc"
+          }
+        ],
+        "width": 750
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2101173646048088064"
+          ],
+          "media_source_tweet_id": [
+            "2101173667011182838"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2102357766732157044",
+        "created_at": "2026-09-22T11:22:06.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-22T12:22:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102357766732157044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1906822898561814528",
+              "start": 3,
+              "username": "_Nattotto_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nwCg9AELx4",
+              "end": 65,
+              "expanded_url": "https://x.com/_Nattotto_/status/2101173667011182838/video/1",
+              "media_key": "13_2101173646048088064",
+              "start": 42,
+              "url": "https://t.co/nwCg9AELx4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102357766732157044",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2101173646048088064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 673
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101173667011182838",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_Nattotto_: のかのか裏の運手組んだけどやることが忙しすぎてこれ https://t.co/nwCg9AELx4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2101173646048088064"
+          ]
+        },
+        "author_id": "1906822898561814528",
+        "conversation_id": "2101173667011182838",
+        "created_at": "2026-09-19T04:56:54.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-19T05:56:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2101173667011182838"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nwCg9AELx4",
+              "end": 49,
+              "expanded_url": "https://x.com/_Nattotto_/status/2101173667011182838/video/1",
+              "media_key": "13_2101173646048088064",
+              "start": 26,
+              "url": "https://t.co/nwCg9AELx4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101173667011182838",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2101173646048088064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6062,
+          "impression_count": 1067328,
+          "like_count": 14034,
+          "quote_count": 76,
+          "reply_count": 43,
+          "retweet_count": 673
+        },
+        "reply_settings": "everyone",
+        "text": "のかのか裏の運手組んだけどやることが忙しすぎてこれ https://t.co/nwCg9AELx4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2102357766732157044",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 814,
+          "following_count": 575,
+          "like_count": 1785,
+          "listed_count": 3,
+          "media_count": 453,
+          "tweet_count": 7354
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-31T21:36:46.000Z",
+        "description": "演奏スキップ禁止中/ゆるキャン△好き\nなっと〜杯優勝者 第一回:@warabimoti__334 \n第二回:@gumi_maccha 夏の陣:@asefuya",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 32,
+                "username": "warabimoti__334"
+              },
+              {
+                "end": 66,
+                "start": 54,
+                "username": "gumi_maccha"
+              },
+              {
+                "end": 79,
+                "start": 71,
+                "username": "asefuya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCduoa…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCduoaonmESUSo-0J6trJAwA?si=vnvQ2s8KvGTf_Nhe",
+                "start": 0,
+                "url": "https://t.co/sacwLFVGXx"
+              }
+            ]
+          }
+        },
+        "id": "1906822898561814528",
+        "is_identity_verified": false,
+        "location": "静岡",
+        "most_recent_tweet_id": "2102315880940241074",
+        "name": "なっと〜",
+        "pinned_tweet_id": "2036699909605429305",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1906822898561814528/1784695915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086242245485932544/nJVk0W4c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1450,
+          "following_count": 1597,
+          "like_count": 18456,
+          "listed_count": 5,
+          "media_count": 1096,
+          "tweet_count": 5035
+        },
+        "url": "https://t.co/sacwLFVGXx",
+        "username": "_Nattotto_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

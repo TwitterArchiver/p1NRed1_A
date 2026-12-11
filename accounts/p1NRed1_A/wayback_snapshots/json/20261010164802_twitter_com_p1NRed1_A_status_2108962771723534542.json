@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108825779832594432"
+      ],
+      "media_source_tweet_id": [
+        "2108826470512791600"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2108962771723534542",
+    "created_at": "2026-10-10T16:48:02.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T17:48:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108962771723534542"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1914958945778851843",
+          "start": 3,
+          "username": "gayclm100100"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/18GzRgENbS",
+          "end": 52,
+          "expanded_url": "https://x.com/gayclm100100/status/2108826470512791600/video/1",
+          "media_key": "13_2108825779832594432",
+          "start": 29,
+          "url": "https://t.co/18GzRgENbS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108962771723534542",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2108825779832594432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 439
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108826470512791600",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gayclm100100: 现在可以发长视频了诶 https://t.co/18GzRgENbS"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 967680,
+        "height": 720,
+        "media_key": "13_2108825779832594432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108825779832594432/img/5dUSV_W0JR0-OZfm.jpg",
+        "public_metrics": {
+          "view_count": 266682
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108825779832594432/vid/avc1/480x270/ZaALn8n3IDGNYTip.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108825779832594432/vid/avc1/640x360/rNFTHDtNeDJBetkB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108825779832594432/vid/avc1/1280x720/-aTpkNBXLzvjlhqG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108825779832594432/pl/5eUDlf9HfC5GAsId.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108825779832594432"
+          ],
+          "media_source_tweet_id": [
+            "2108826470512791600"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108962771723534542",
+        "created_at": "2026-10-10T16:48:02.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T17:48:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108962771723534542"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1914958945778851843",
+              "start": 3,
+              "username": "gayclm100100"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/18GzRgENbS",
+              "end": 52,
+              "expanded_url": "https://x.com/gayclm100100/status/2108826470512791600/video/1",
+              "media_key": "13_2108825779832594432",
+              "start": 29,
+              "url": "https://t.co/18GzRgENbS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108962771723534542",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108825779832594432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 439
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108826470512791600",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gayclm100100: 现在可以发长视频了诶 https://t.co/18GzRgENbS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108825779832594432"
+          ]
+        },
+        "author_id": "1914958945778851843",
+        "conversation_id": "2108826470512791600",
+        "created_at": "2026-10-10T07:46:25.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T08:46:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108826470512791600"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/18GzRgENbS",
+              "end": 34,
+              "expanded_url": "https://x.com/gayclm100100/status/2108826470512791600/video/1",
+              "media_key": "13_2108825779832594432",
+              "start": 11,
+              "url": "https://t.co/18GzRgENbS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108826470512791600",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2108825779832594432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 2065,
+          "impression_count": 195756,
+          "like_count": 6451,
+          "quote_count": 17,
+          "reply_count": 67,
+          "retweet_count": 439
+        },
+        "reply_settings": "everyone",
+        "text": "现在可以发长视频了诶 https://t.co/18GzRgENbS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2108962771723534542",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 866,
+          "following_count": 608,
+          "like_count": 1810,
+          "listed_count": 3,
+          "media_count": 469,
+          "tweet_count": 7575
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-23T08:26:18.000Z",
+        "description": "曾用名《性欲灭火器涩情小品收藏家直男嫖娼必看百科全书戒冲天后精子克星今夜百乐门虚拟贞操锁成人故事秽绝育大使》《乌兰图雅》《南湘》《好彩妹》《冻龄女神刘晓庆》《田小草》等",
+        "id": "1914958945778851843",
+        "is_identity_verified": false,
+        "location": "青岛",
+        "most_recent_tweet_id": "2108901820378808514",
+        "name": "好彩妹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914958945778851843/1767529583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079877348091195392/LhQqrOeo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18508,
+          "following_count": 753,
+          "like_count": 3534,
+          "listed_count": 26,
+          "media_count": 471,
+          "tweet_count": 556
+        },
+        "url": "",
+        "username": "gayclm100100",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

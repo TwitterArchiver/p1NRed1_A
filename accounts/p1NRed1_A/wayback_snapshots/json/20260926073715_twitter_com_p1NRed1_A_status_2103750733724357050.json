@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2103508704083820544"
+      ],
+      "media_source_tweet_id": [
+        "2103508810350657558"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2103750733724357050",
+    "created_at": "2026-09-26T07:37:15.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-26T08:37:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103750733724357050"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 15,
+          "tag": "nsfw"
+        },
+        {
+          "end": 78,
+          "start": 21,
+          "tag": "AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1877718841746436096",
+          "start": 3,
+          "username": "boy_akali"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nQFgEdHP6g",
+          "end": 115,
+          "expanded_url": "https://x.com/boy_akali/status/2103508810350657558/video/1",
+          "media_key": "13_2103508704083820544",
+          "start": 92,
+          "url": "https://t.co/nQFgEdHP6g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103750733724357050",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2103508704083820544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 282
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103508810350657558",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @boy_akali: #nsfw #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ \n中秋最后一小时再整个活 https://t.co/nQFgEdHP6g"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 62366,
+        "height": 720,
+        "media_key": "13_2103508704083820544",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2103508704083820544/img/LugXTtOaqHY9s_As.jpg",
+        "public_metrics": {
+          "view_count": 40526
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103508704083820544/vid/avc1/480x270/QkyCXk2UupbFkATJ.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103508704083820544/vid/avc1/640x360/NZg0EaJQwMgs7hvp.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103508704083820544/vid/avc1/1280x720/yiJvtn2rnawLyIro.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103508704083820544/pl/tJEdnJG5da0_GGmE.m3u8?tag=14"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103508704083820544"
+          ],
+          "media_source_tweet_id": [
+            "2103508810350657558"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2103750733724357050",
+        "created_at": "2026-09-26T07:37:15.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T08:37:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103750733724357050"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "nsfw"
+            },
+            {
+              "end": 78,
+              "start": 21,
+              "tag": "AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1877718841746436096",
+              "start": 3,
+              "username": "boy_akali"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nQFgEdHP6g",
+              "end": 115,
+              "expanded_url": "https://x.com/boy_akali/status/2103508810350657558/video/1",
+              "media_key": "13_2103508704083820544",
+              "start": 92,
+              "url": "https://t.co/nQFgEdHP6g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103750733724357050",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2103508704083820544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 282
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103508810350657558",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @boy_akali: #nsfw #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ \n中秋最后一小时再整个活 https://t.co/nQFgEdHP6g"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2103508704083820544"
+          ]
+        },
+        "author_id": "1877718841746436096",
+        "conversation_id": "2103508810350657558",
+        "created_at": "2026-09-25T15:35:56.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-25T16:35:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103508810350657558"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "nsfw"
+            },
+            {
+              "end": 63,
+              "start": 6,
+              "tag": "AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nQFgEdHP6g",
+              "end": 100,
+              "expanded_url": "https://x.com/boy_akali/status/2103508810350657558/video/1",
+              "media_key": "13_2103508704083820544",
+              "start": 77,
+              "url": "https://t.co/nQFgEdHP6g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103508810350657558",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2103508704083820544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1249,
+          "impression_count": 47498,
+          "like_count": 2562,
+          "quote_count": 21,
+          "reply_count": 71,
+          "retweet_count": 282
+        },
+        "reply_settings": "everyone",
+        "text": "#nsfw #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ \n中秋最后一小时再整个活 https://t.co/nQFgEdHP6g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ0z7o"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2103750733724357050",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 805,
+          "following_count": 574,
+          "like_count": 1783,
+          "listed_count": 3,
+          "media_count": 460,
+          "tweet_count": 7379
+        },
+        "url": "https://t.co/9GooAZ0z7o",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-10T14:07:26.000Z",
+        "description": "AI-generated by @boy_akali (Iran)\n本人用AI生成的图片\\视频，禁止倒卖、商用、二次上传\n(声明：本人在国内平台没有任何账号，发现转载将会停更该贴角色直到转载者下贴）\n抖音❌ 快手❌ B站❌\n大香蕉生图链接：https://t.co/IeajPoTTDO\n留学中，不约~",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 16,
+                "username": "boy_akali"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "labnana.com/?aff=4ce3",
+                "end": 143,
+                "expanded_url": "http://labnana.com?aff=4ce3",
+                "start": 120,
+                "url": "https://t.co/IeajPoTTDO"
+              }
+            ]
+          }
+        },
+        "id": "1877718841746436096",
+        "is_identity_verified": false,
+        "location": "纽约",
+        "most_recent_tweet_id": "2103559508069093815",
+        "name": "BoyAkali",
+        "pinned_tweet_id": "2027597363108581590",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877718841746436096/1740750271",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1895470191066423296/p2mQUkSl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37528,
+          "following_count": 72,
+          "like_count": 329,
+          "listed_count": 114,
+          "media_count": 1002,
+          "tweet_count": 1555
+        },
+        "url": "",
+        "username": "boy_akali",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

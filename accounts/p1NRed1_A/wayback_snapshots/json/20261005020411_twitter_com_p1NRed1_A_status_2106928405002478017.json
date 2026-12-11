@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2106928405002478017",
+    "created_at": "2026-10-05T02:04:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T03:04:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106928405002478017"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 139,
+          "start": 135,
+          "tag": "王竹子"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2104439940419567616",
+          "start": 3,
+          "username": "shumengshequ"
+        }
+      ],
+      "urls": [
+        {
+          "description": "束梦社区，专注搭子交友、同城交友、亚文化交友的兴趣社区，为年轻人提供安全高效的交友平台。",
+          "display_url": "shumengd.com",
+          "end": 77,
+          "expanded_url": "https://www.shumengd.com",
+          "start": 54,
+          "status": 200,
+          "title": "束梦社区",
+          "unwound_url": "https://www.shumengd.com",
+          "url": "https://t.co/mLygsT963r"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106928405002478017",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 67
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106715973600637294",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shumengshequ: 王竹子| 用芒果做“圣水”是一种什么体验？\n芒果圣水的味道你尝过过~\n\nhttps://t.co/mLygsT963r    加入社区找搭子呀 \n兴趣交友搭子/恋爱搭子/户外搭子/约会搭子... \n更多内容查看公众号【竹子阿姨s】\n\n#王竹子…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 576041,
+        "height": 1080,
+        "media_key": "13_2104831058290315264",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2104831058290315264/img/eJlg5NgpbRpm9VZG.jpg",
+        "public_metrics": {
+          "view_count": 71250
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2104831058290315264/pl/MfGV3Umrjwq-DAOR.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104831058290315264/vid/avc1/1920x1080/Pf8ScxIZdDEK4ytC.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104831058290315264/vid/avc1/480x270/sBfFVs3oJCIE_nvU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104831058290315264/vid/avc1/1280x720/GiUrrMDrHwodca5J.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104831058290315264/vid/avc1/640x360/c-yFiBy8eN-7CM2T.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2106928405002478017",
+        "created_at": "2026-10-05T02:04:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T03:04:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106928405002478017"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 139,
+              "start": 135,
+              "tag": "王竹子"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2104439940419567616",
+              "start": 3,
+              "username": "shumengshequ"
+            }
+          ],
+          "urls": [
+            {
+              "description": "束梦社区，专注搭子交友、同城交友、亚文化交友的兴趣社区，为年轻人提供安全高效的交友平台。",
+              "display_url": "shumengd.com",
+              "end": 77,
+              "expanded_url": "https://www.shumengd.com",
+              "start": 54,
+              "status": 200,
+              "title": "束梦社区",
+              "unwound_url": "https://www.shumengd.com",
+              "url": "https://t.co/mLygsT963r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106928405002478017",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 67
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106715973600637294",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shumengshequ: 王竹子| 用芒果做“圣水”是一种什么体验？\n芒果圣水的味道你尝过过~\n\nhttps://t.co/mLygsT963r    加入社区找搭子呀 \n兴趣交友搭子/恋爱搭子/户外搭子/约会搭子... \n更多内容查看公众号【竹子阿姨s】\n\n#王竹子…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2104831058290315264"
+          ]
+        },
+        "author_id": "2104439940419567616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106715973600637294",
+        "created_at": "2026-10-04T12:00:03.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T13:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106715973600637294"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 121,
+              "start": 117,
+              "tag": "王竹子"
+            },
+            {
+              "end": 128,
+              "start": 125,
+              "tag": "sm"
+            },
+            {
+              "end": 140,
+              "start": 132,
+              "tag": "束梦亚文化社区"
+            }
+          ],
+          "urls": [
+            {
+              "description": "束梦社区，专注搭子交友、同城交友、亚文化交友的兴趣社区，为年轻人提供安全高效的交友平台。",
+              "display_url": "shumengd.com",
+              "end": 59,
+              "expanded_url": "https://www.shumengd.com",
+              "start": 36,
+              "status": 200,
+              "title": "束梦社区",
+              "unwound_url": "https://www.shumengd.com",
+              "url": "https://t.co/mLygsT963r"
+            },
+            {
+              "display_url": "pic.x.com/Ynwm75BVTa",
+              "end": 164,
+              "expanded_url": "https://x.com/shumengshequ/status/2106715973600637294/video/1",
+              "media_key": "13_2104831058290315264",
+              "start": 141,
+              "url": "https://t.co/Ynwm75BVTa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106715973600637294",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2104831058290315264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 357,
+          "impression_count": 88355,
+          "like_count": 1100,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "王竹子| 用芒果做“圣水”是一种什么体验？\n芒果圣水的味道你尝过过~\n\nhttps://t.co/mLygsT963r    加入社区找搭子呀 \n兴趣交友搭子/恋爱搭子/户外搭子/约会搭子... \n更多内容查看公众号【竹子阿姨s】\n\n#王竹子    #sm    #束梦亚文化社区 https://t.co/Ynwm75BVTa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2106928405002478017",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 589,
+          "like_count": 1779,
+          "listed_count": 3,
+          "media_count": 467,
+          "tweet_count": 7447
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T05:16:33.000Z",
+        "description": "束梦亚文化社区唯一X账号！https://t.co/IBIpNzeFSo   加入社区找搭子，兴趣交友搭子/恋爱搭子/户外搭子/聊天搭子。 公众号【竹子阿姨S】查看更多内容",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "shumengd.com",
+                "end": 36,
+                "expanded_url": "http://www.shumengd.com",
+                "start": 13,
+                "url": "https://t.co/IBIpNzeFSo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shumengd.com",
+                "end": 23,
+                "expanded_url": "http://www.shumengd.com",
+                "start": 0,
+                "url": "https://t.co/IBIpNzeFSo"
+              }
+            ]
+          }
+        },
+        "id": "2104439940419567616",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2106715973600637294",
+        "name": "束梦亚文化社区",
+        "pinned_tweet_id": "2106715973600637294",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104439940419567616/1790574185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104440356234498048/mBSKlUol_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3359,
+          "following_count": 9,
+          "like_count": 0,
+          "listed_count": 4,
+          "media_count": 10,
+          "tweet_count": 10
+        },
+        "url": "https://t.co/IBIpNzeFSo",
+        "username": "shumengshequ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

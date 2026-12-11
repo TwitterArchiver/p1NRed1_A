@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108540649029128193"
+      ],
+      "media_source_tweet_id": [
+        "2108540725461987741"
+      ]
+    },
+    "author_id": "1729436345913995265",
+    "conversation_id": "2108544361751532011",
+    "created_at": "2026-10-09T13:05:25.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T14:05:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108544361751532011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "4831822272",
+          "start": 3,
+          "username": "casvalfujiyoshi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LnEh6o93XA",
+          "end": 56,
+          "expanded_url": "https://x.com/casvalfujiyoshi/status/2108540725461987741/photo/1",
+          "media_key": "3_2108540649029128193",
+          "start": 33,
+          "url": "https://t.co/LnEh6o93XA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108544361751532011",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2108540649029128193"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108540725461987741",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @casvalfujiyoshi: 皆様、おやす ｍｅ!! https://t.co/LnEh6o93XA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2595,
+        "media_key": "3_2108540649029128193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMKjHvaUAEhWWX.jpg",
+        "width": 3946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108540649029128193"
+          ],
+          "media_source_tweet_id": [
+            "2108540725461987741"
+          ]
+        },
+        "author_id": "1729436345913995265",
+        "conversation_id": "2108544361751532011",
+        "created_at": "2026-10-09T13:05:25.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:05:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108544361751532011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "4831822272",
+              "start": 3,
+              "username": "casvalfujiyoshi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LnEh6o93XA",
+              "end": 56,
+              "expanded_url": "https://x.com/casvalfujiyoshi/status/2108540725461987741/photo/1",
+              "media_key": "3_2108540649029128193",
+              "start": 33,
+              "url": "https://t.co/LnEh6o93XA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108544361751532011",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108540649029128193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108540725461987741",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @casvalfujiyoshi: 皆様、おやす ｍｅ!! https://t.co/LnEh6o93XA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108540649029128193"
+          ]
+        },
+        "author_id": "4831822272",
+        "conversation_id": "2108540725461987741",
+        "created_at": "2026-10-09T12:50:58.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T13:50:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108540725461987741"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LnEh6o93XA",
+              "end": 35,
+              "expanded_url": "https://x.com/casvalfujiyoshi/status/2108540725461987741/photo/1",
+              "media_key": "3_2108540649029128193",
+              "start": 12,
+              "url": "https://t.co/LnEh6o93XA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108540725461987741",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108540649029128193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "皆様、おやす ｍｅ!! https://t.co/LnEh6o93XA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2108544361751532011",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 858,
+          "following_count": 601,
+          "like_count": 1797,
+          "listed_count": 3,
+          "media_count": 469,
+          "tweet_count": 7532
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-29T20:56:04.000Z",
+        "description": "週刊少年サンデーに『#シブヤニアファミリー』大好評連載中の #久米田康治 ｾﾝｾの信者アカウント。主に写経してます。絵師ではなくあくまでも投稿屋ですっ(๑•̀ㅁ•́๑)✧\n殆どフォロバ出来てなくて申し訳ないｽが、お気軽にお声掛けて下さいね♪勝利の投稿を君にッ(*￣ー￣)ゞ！ジィーークッ･久米田ッ!!",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 21,
+                "start": 10,
+                "tag": "シブヤニアファミリー"
+              },
+              {
+                "end": 36,
+                "start": 30,
+                "tag": "久米田康治"
+              }
+            ]
+          }
+        },
+        "id": "4831822272",
+        "is_identity_verified": false,
+        "location": "渋谷駅近",
+        "most_recent_tweet_id": "2108543035302912214",
+        "name": "キャスバル(久米田 world Order)",
+        "pinned_tweet_id": "1093451123116060672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4831822272/1765667487",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1764768019392483328/G811_kBp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1054,
+          "following_count": 51,
+          "like_count": 318819,
+          "listed_count": 15,
+          "media_count": 12248,
+          "tweet_count": 213368
+        },
+        "url": "",
+        "username": "casvalfujiyoshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

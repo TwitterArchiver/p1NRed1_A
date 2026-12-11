@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1729436345913995265",
+    "conversation_id": "2104529265815617809",
+    "created_at": "2026-09-28T11:10:51.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T12:10:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2104529265815617809"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1642911353408200705",
+          "start": 3,
+          "username": "1wtbhapp2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104529265815617809",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 437
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104166698249331112",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1wtbhapp2: 그냥 죽으면 안될까요\n내가 왜 이렇게 많은 걱정들을 해야하는거지\n죽으면 되는거잖아"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729436345913995265",
+        "conversation_id": "2104529265815617809",
+        "created_at": "2026-09-28T11:10:51.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T12:10:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104529265815617809"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1642911353408200705",
+              "start": 3,
+              "username": "1wtbhapp2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104529265815617809",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 437
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104166698249331112",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1wtbhapp2: 그냥 죽으면 안될까요\n내가 왜 이렇게 많은 걱정들을 해야하는거지\n죽으면 되는거잖아"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1642911353408200705",
+        "conversation_id": "2104166698249331112",
+        "created_at": "2026-09-27T11:10:09.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T12:10:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104166698249331112"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104166698249331112",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 31221,
+          "like_count": 1589,
+          "quote_count": 24,
+          "reply_count": 4,
+          "retweet_count": 437
+        },
+        "reply_settings": "everyone",
+        "text": "그냥 죽으면 안될까요\n내가 왜 이렇게 많은 걱정들을 해야하는거지\n죽으면 되는거잖아"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-28T09:45:45.000Z",
+        "description": "死全家星人\n永远@memom1229345\n我的画@O_044_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 8,
+                "username": "memom1229345"
+              },
+              {
+                "end": 32,
+                "start": 25,
+                "username": "O_044_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/gudong1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/gudong1",
+                "start": 0,
+                "url": "https://t.co/9GooAZ01hQ"
+              }
+            ]
+          }
+        },
+        "id": "1729436345913995265",
+        "is_identity_verified": false,
+        "location": "死全家星",
+        "most_recent_tweet_id": "2104529265815617809",
+        "name": "咕咚",
+        "pinned_tweet_id": "1909930064051134531",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1729436345913995265/1753361560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076577294790139904/Fz-jPCGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 823,
+          "following_count": 579,
+          "like_count": 1783,
+          "listed_count": 3,
+          "media_count": 463,
+          "tweet_count": 7399
+        },
+        "url": "https://t.co/9GooAZ01hQ",
+        "username": "p1NRed1_A",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-03T15:26:11.000Z",
+        "description": "비계 @1w1ove",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 3,
+                "username": "1w1ove"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/1whapp2",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/1whapp2",
+                "start": 0,
+                "url": "https://t.co/ROODuQv1y7"
+              }
+            ]
+          }
+        },
+        "id": "1642911353408200705",
+        "is_identity_verified": false,
+        "location": "트친원하시면디엠주세요구독블블,디엠알림모두off급하면멘션",
+        "most_recent_tweet_id": "2104528661466796245",
+        "name": "쭈",
+        "pinned_tweet_id": "2093827572253769780",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1642911353408200705/1788063708",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093827065644736512/cldpAXdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 76,
+          "like_count": 341,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 423
+        },
+        "url": "https://t.co/ROODuQv1y7",
+        "username": "1wtbhapp2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
